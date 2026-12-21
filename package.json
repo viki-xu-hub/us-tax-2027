@@ -1,0 +1,46 @@
+{
+  "name": "us-tax-2027",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2027 US federal tax formulas and a sourced 50-state take-home pay JSON dataset.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "tax",
+    "us-tax",
+    "2027",
+    "tax-brackets",
+    "state-income-tax",
+    "take-home-pay",
+    "paycheck",
+    "dataset",
+    "json"
+  ],
+  "homepage": "https://www.paycheckscalculator.org/take-home-pay-100k-by-state",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/viki-xu-hub/us-tax-2027.git"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./data/federal-2027.json": "./data/federal-2027.json",
+    "./data/states-2027.json": "./data/states-2027.json"
+  },
+  "files": [
+    "src",
+    "data",
+    "examples",
+    "README.md",
+    "DATA_SOURCES.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/take-home-100k.mjs"
+  },
+  "engines": {
+    "node": ">=20.10"
+  }
+}

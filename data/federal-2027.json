@@ -1,0 +1,94 @@
+{
+  "year": 2027,
+  "asOf": "2026-12-21",
+  "currency": "USD",
+  "sources": {
+    "inflationAdjustments": {
+      "label": "IRS Revenue Procedure 2026-35",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+    },
+    "newsRelease": {
+      "label": "IR-2026-133 (November 5, 2026)",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
+    },
+    "socialSecurityWageBase": {
+      "label": "SSA, Contribution and Benefit Base",
+      "url": "https://www.ssa.gov/oact/cola/cbb.html"
+    },
+    "additionalMedicare": {
+      "label": "IRS Topic No. 560, Additional Medicare tax",
+      "url": "https://www.irs.gov/taxtopics/tc560"
+    },
+    "companionGuide": {
+      "label": "Paycheck Calculator, 2027 federal tax brackets",
+      "url": "https://www.paycheckscalculator.org/2027-tax-brackets"
+    }
+  },
+  "standardDeduction": {
+    "single": 16600,
+    "married": 33200,
+    "head": 24925,
+    "separate": 16600
+  },
+  "additionalStandardDeductionPerCondition": {
+    "single": 2100,
+    "married": 1700,
+    "head": 2100,
+    "separate": 1700
+  },
+  "dependentStandardDeduction": {
+    "minimum": 1400,
+    "earnedIncomeAddition": 500,
+    "cap": "regular standard deduction for the filing status"
+  },
+  "ordinaryBrackets": {
+    "single": [
+      { "from": 0, "ratePct": 10, "baseTaxAtFrom": 0 },
+      { "from": 12800, "ratePct": 12, "baseTaxAtFrom": 1280 },
+      { "from": 52025, "ratePct": 22, "baseTaxAtFrom": 5987 },
+      { "from": 109125, "ratePct": 24, "baseTaxAtFrom": 18549 },
+      { "from": 208325, "ratePct": 32, "baseTaxAtFrom": 42357 },
+      { "from": 264550, "ratePct": 35, "baseTaxAtFrom": 60349 },
+      { "from": 661375, "ratePct": 37, "baseTaxAtFrom": 199237.75 }
+    ],
+    "married": [
+      { "from": 0, "ratePct": 10, "baseTaxAtFrom": 0 },
+      { "from": 25600, "ratePct": 12, "baseTaxAtFrom": 2560 },
+      { "from": 104050, "ratePct": 22, "baseTaxAtFrom": 11974 },
+      { "from": 218250, "ratePct": 24, "baseTaxAtFrom": 37098 },
+      { "from": 416650, "ratePct": 32, "baseTaxAtFrom": 84714 },
+      { "from": 529100, "ratePct": 35, "baseTaxAtFrom": 120698 },
+      { "from": 793650, "ratePct": 37, "baseTaxAtFrom": 213290.5 }
+    ],
+    "head": [
+      { "from": 0, "ratePct": 10, "baseTaxAtFrom": 0 },
+      { "from": 18250, "ratePct": 12, "baseTaxAtFrom": 1825 },
+      { "from": 69650, "ratePct": 22, "baseTaxAtFrom": 7993 },
+      { "from": 109100, "ratePct": 24, "baseTaxAtFrom": 16672 },
+      { "from": 208300, "ratePct": 32, "baseTaxAtFrom": 40480 },
+      { "from": 264550, "ratePct": 35, "baseTaxAtFrom": 58480 },
+      { "from": 661350, "ratePct": 37, "baseTaxAtFrom": 197360 }
+    ],
+    "separate": [
+      { "from": 0, "ratePct": 10, "baseTaxAtFrom": 0 },
+      { "from": 12800, "ratePct": 12, "baseTaxAtFrom": 1280 },
+      { "from": 52025, "ratePct": 22, "baseTaxAtFrom": 5987 },
+      { "from": 109125, "ratePct": 24, "baseTaxAtFrom": 18549 },
+      { "from": 208325, "ratePct": 32, "baseTaxAtFrom": 42357 },
+      { "from": 264550, "ratePct": 35, "baseTaxAtFrom": 60349 },
+      { "from": 396825, "ratePct": 37, "baseTaxAtFrom": 106645.25 }
+    ]
+  },
+  "fica": {
+    "socialSecurityRatePct": 6.2,
+    "socialSecurityWageBase": 192300,
+    "medicareRatePct": 1.45,
+    "additionalMedicareRatePct": 0.9,
+    "additionalMedicareThresholds": {
+      "single": 200000,
+      "married": 250000,
+      "head": 200000,
+      "separate": 125000
+    }
+  }
+}
